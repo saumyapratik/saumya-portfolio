@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saumya Pratik — Portfolio</title>
+  <meta name="description" content="Saumya Pratik — 2nd-year CSE (AIML) student portfolio" />
+  <link rel="stylesheet" href="webiste.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#" id="brand-name">Saumya Pratik</a>
+        <div class="small-title" id="brand-title">2nd-year CSE (AIML) Student</div>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <a href="#projects">Projects</a>
+        <a href="#journal">Work Journal</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+      </nav>
+
+      <button class="mobile-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero card" id="home">
+      <div class="hero-left">
+        <h1 id="hero-name">Saumya Pratik</h1>
+        <p class="lead" id="hero-title">2nd-year CSE (AIML) Student</p>
+        <p id="hero-bio">
+          I am a 2nd-year Computer Science student specializing in AI & Machine Learning (AIML). I enjoy building small projects, learning model implementations, and improving my programming skills. (Replace this with 2–3 lines about you.)
+        </p>
+
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/saumya-pratik-235541325?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" id="link-linkedin">LinkedIn</a>
+          <a href="https://github.com/saumyapratik" target="_blank" id="link-github">GitHub</a>
+          <a href="https://www.instagram.com/saumya_pratik__/" target="_blank" id="link-other">Other</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img src="profile.jpg" alt="Profile photo" class="profile-img" id="profile-img">
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects / Case Studies</h2>
+      <div class="grid projects-grid">
+        <!-- Sample Project 1 -->
+        <article class="card project">
+          <div class="project-head">
+            <h3 class="project-title">Handwritten Digit Classifier</h3>
+            <span class="badge completed">Completed</span>
+          </div>
+          <p class="project-desc">Built a simple MNIST classifier using a small neural network. Learned data prep, training, and evaluation basics.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">ML</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">View (placeholder)</a>
+        </article>
+
+        <!-- Sample Project 2 -->
+        <article class="card project">
+          <div class="project-head">
+            <h3 class="project-title">Personal Website (This Portfolio)</h3>
+            <span class="badge completed">Completed</span>
+          </div>
+          <p class="project-desc">A responsive portfolio built with HTML, CSS and a little JavaScript to showcase projects and contact details.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="https://github.com/saumyapratik/my-portfolio
+" class="project-link" target="_blank">Repository / Files</a>
+        </article>
+
+        <!-- Sample Project 3 -->
+        <article class="card project">
+          <div class="project-head">
+            <h3 class="project-title">Titanic Data Analysis (Coursework)</h3>
+            <span class="badge completed">Completed</span>
+          </div>
+          <p class="project-desc">Exploratory data analysis + simple classification models to predict survival using pandas and scikit-learn.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">scikit-learn</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">Notebook</a>
+        </article>
+
+        <!-- Sample Project 4 -->
+        <article class="card project">
+          <div class="project-head">
+            <h3 class="project-title">Chatbot Prototype</h3>
+            <span class="badge inprogress">In Progress</span>
+          </div>
+          <p class="project-desc">A simple rule-based chatbot for FAQs; planning to upgrade with a small retrieval model later.</p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">NLP</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">Demo (placeholder)</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Work Journal -->
+    <section id="journal" class="section">
+      <h2>Work Journal / Updates</h2>
+      <ul class="journal-list card">
+        <li>Completed "Introduction to Machine Learning" course module — Oct 2025.</li>
+        <li>Built and tested a small MNIST digit classifier as a learning project.</li>
+        <li>Working on a simple chatbot prototype to learn NLP basics.</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card contact-card">
+          <p>If you'd like to reach out — <a href="mailto:pratiksaumya1@gmail.com" id="contact-email">pratiksaumya1@gmail.com</a></p>
+
+          <form id="contact-form">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" name="name" placeholder="Your name" required>
+
+            <label for="cemail">Email</label>
+            <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+
+            <label for="cmessage">Message</label>
+            <textarea id="cmessage" name="message" placeholder="Write a message..." required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="card contact-info">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="resume.pdf" id="link-cv" target="_blank">View resume (PDF)</a></li>
+            <li><a href="https://www.linkedin.com/in/saumya-pratik-235541325?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" id="link-linkedin-2" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com/saumyapratik" id="link-github-2" target="blank">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Saumya Pratik — Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="website.js"></script>
+</body>
+</html>
